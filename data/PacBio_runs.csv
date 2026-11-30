@@ -1,0 +1,9 @@
+﻿library,run,fastq
+S1_LibA,S1_lib_rep_A_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/1_A01/bc2176--bc2176/m64272e_250701_181441.hifi_reads.bc2176--bc2176.fastq.gz
+S1_LibB,S1_lib_rep_B_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/2_B01/bc2177--bc2177/m64272e_250703_051119.hifi_reads.bc2177--bc2177.fastq.gz
+S2_LibA,S2_lib_rep_A_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/3_C01/bc2178--bc2178/m64272e_250704_160952.hifi_reads.bc2178--bc2178.fastq.gz
+S2_LibB,S2_lib_rep_B_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/4_D01/bc2179--bc2179/m64272e_250706_030824.hifi_reads.bc2179--bc2179.fastq.gz
+S_LibA,S_S1_A_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/1_A01/bc2176--bc2176/m64272e_250701_181441.hifi_reads.bc2176--bc2176.fastq.gz
+S_LibB,S_S1_B_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/2_B01/bc2177--bc2177/m64272e_250703_051119.hifi_reads.bc2177--bc2177.fastq.gz
+S_LibA,S_S2_A_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/3_C01/bc2178--bc2178/m64272e_250704_160952.hifi_reads.bc2178--bc2178.fastq.gz
+S_LibB,S_S2_B_250707,/fh/fast/bloom_j/SR/ngs/pacbio/250701_WenlinRen/r64272e_20250701_175850/4_D01/bc2179--bc2179/m64272e_250706_030824.hifi_reads.bc2179--bc2179.fastq.gz

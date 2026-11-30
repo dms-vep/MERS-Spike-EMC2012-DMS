@@ -1,0 +1,68 @@
+# Configuration for `configure-dms-viz`, keyed by names given to output JSONs
+# See https://dms-viz.github.io/dms-viz-docs/preparing-data/command-line-api/
+# for more on `configure-dms-viz`.
+
+#---------------------------------------------------------------------------------------
+# Structure 7ymx
+#  - is cryo-EM of full MERS spike with 1 up RBD and 2 down RBDs
+#  - MERS spike is chains A, B, C; antibody S41 is chains H and K
+#---------------------------------------------------------------------------------------
+
+cell_entry_on_1up_2down_spike:
+  pdb_id: 7ymx
+  name: MERS-CoV spike mutation effects on entry in camel DPP4 cells (1 up, 2 down spike; PDB 7ymx)
+  pdb_type: asymmetric_unit  # show 'asymmetric_unit' or 'biological_assembly' or 'file' for structure
+  # `data_csv` is CSV of DMS data, must have columns 'site', 'wildtype', and 'mutant'. Also must
+  # have a column corresponding to `metric` defined below, and `opt_params[condition]` if that is
+  # defined; OR you must specify `melt_condition_metric_cols`.
+  data_csv: results/summaries/sera_escape_and_DPP4_binding.csv
+  # `sitemap_csv` is CSV that must have columns 'reference_site' (corresponding to site in `data_csv`)
+  # as well as 'sequential_site', 'protein_site', and 'chains' which have meaning described here:
+  # https://dms-viz.github.io/dms-viz-docs/preparing-data/data-requirements/#sitemap
+  sitemap_csv: data/dms_viz_sitemaps/7ymx_sitemap.csv
+  # `melt_condition_metric_cols` is for when there are several columns in `data_csv`
+  # that need to be melted to create the 'metric' column and 'condition' column defined
+  # in `opt_params`. In that case, list the columns to melt. Otherwise set to 'null'.
+  melt_condition_metric_cols: null
+  metric: entry in camel DPP4 cells  # metric to plot, in `data_csv` or created by `melt_conditions_metric_cols`
+  # optional params, have same meaning as to `configure-dms-viz`:
+  # https://dms-viz.github.io/dms-viz-docs/preparing-data/command-line-api/
+  opt_params: &cell_entry_opt_params
+    included-chains: A B C
+    excluded-chains: H K
+    alphabet: RKHDEQNSTYWFAILMVGPC
+    floor: False
+    summary-stat: mean
+    tooltip-cols: {sequential_site: sequential site, region: region}
+    heatmap-limits: "-4, 0, 2"
+
+anti-RBD_sera_escape_on_1up_2down_spike:
+  pdb_id: 7ymx
+  name: MERS-CoV spike mutation effects on neutralization by anti-RBD sera (1 up, 2 down spike; PDB 7ymx)
+  pdb_type: asymmetric_unit
+  data_csv: results/summaries/sera_escape_and_DPP4_binding.csv
+  sitemap_csv: data/dms_viz_sitemaps/7ymx_sitemap.csv
+  melt_condition_metric_cols: null
+  metric: RBD-I53-50 sera escape
+  metric-name: anti-RBD sera escape
+  opt_params: &escape_opt_params
+    included-chains: A B C
+    excluded-chains: H K
+    alphabet: RKHDEQNSTYWFAILMVGPC
+    floor: False
+    summary-stat: sum
+    tooltip-cols: {entry in camel DPP4 cells: entry in camel DPP4 cells, sequential_site: sequential site, region: region, RBD-I53-50 sera escape: anti-RBD sera escape, camel DPP4 binding escape: camel DPP4 binding}
+    filter-cols: {entry in camel DPP4 cells: entry in camel DPP4 cells}
+    filter-limits: {entry in camel DPP4 cells: [-4, -1.5, 0]}
+    heatmap-limits: "-2, 0, 2"
+
+camel-DPP4_binding_on_1up_2down_spike:
+  pdb_id: 7ymx
+  name: MERS-CoV spike mutation effects on camel DPP4 binding (1 up, 2 down spike; PDB 7ymx)
+  pdb_type: asymmetric_unit
+  data_csv: results/summaries/sera_escape_and_DPP4_binding.csv
+  sitemap_csv: data/dms_viz_sitemaps/7ymx_sitemap.csv
+  melt_condition_metric_cols: null
+  metric: camel DPP4 binding escape
+  metric-name: camel DPP4 binding
+  opt_params: *escape_opt_params

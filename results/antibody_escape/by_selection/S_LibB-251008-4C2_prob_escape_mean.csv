@@ -1,0 +1,25 @@
+sample,concentration,use_in_fit,n_substitutions,n_variants,censored,probability escape
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,0,14109,"censored to [0, 1]",0.01656
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,1,43253,"censored to [0, 1]",0.03754
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,2,17212,"censored to [0, 1]",0.05382
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,>2,4775,"censored to [0, 1]",0.07182
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,0,14109,"censored to [0, 1]",0.02293
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,1,43252,"censored to [0, 1]",0.06153
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,2,17211,"censored to [0, 1]",0.08947
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,>2,4775,"censored to [0, 1]",0.1112
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,0,14109,"censored to [0, 1]",0.01696
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,1,43252,"censored to [0, 1]",0.04049
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,2,17211,"censored to [0, 1]",0.05864
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,>2,4775,"censored to [0, 1]",0.07724
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,0,14109,not censored,0.01666
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,1,43253,not censored,0.03929
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,2,17212,not censored,0.05677
+S_LibB-251008-293T_camel_DPP4-4C2-160,160,True,>2,4775,not censored,0.07498
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,0,14109,not censored,0.02323
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,1,43252,not censored,0.06643
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,2,17211,not censored,0.09675
+S_LibB-251008-293T_camel_DPP4-4C2-20,20,True,>2,4775,not censored,0.1222
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,0,14109,not censored,0.01699
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,1,43252,not censored,0.042
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,2,17211,not censored,0.06125
+S_LibB-251008-293T_camel_DPP4-4C2-80,80,True,>2,4775,not censored,0.07969

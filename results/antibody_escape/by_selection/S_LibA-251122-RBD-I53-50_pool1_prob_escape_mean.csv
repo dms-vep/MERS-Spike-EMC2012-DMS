@@ -1,0 +1,25 @@
+sample,concentration,use_in_fit,n_substitutions,n_variants,censored,probability escape
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,0,15582,"censored to [0, 1]",0.1516
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,1,49087,"censored to [0, 1]",0.1973
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,2,20087,"censored to [0, 1]",0.2394
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,>2,5773,"censored to [0, 1]",0.2859
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,0,15582,"censored to [0, 1]",0.05074
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,1,49087,"censored to [0, 1]",0.09287
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,2,20087,"censored to [0, 1]",0.1303
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,>2,5773,"censored to [0, 1]",0.1634
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,0,15582,"censored to [0, 1]",0.3981
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,1,49087,"censored to [0, 1]",0.4166
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,2,20087,"censored to [0, 1]",0.4311
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,>2,5773,"censored to [0, 1]",0.4393
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,0,15582,not censored,0.1526
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,1,49087,not censored,0.2033
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,2,20087,not censored,0.249
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-15IC99,0.0214,True,>2,5773,not censored,0.3039
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,0,15582,not censored,0.05094
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,1,49087,not censored,0.09527
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,2,20087,not censored,0.1342
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-30IC99,0.0429,True,>2,5773,not censored,0.1686
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,0,15582,not censored,0.4046
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,1,49087,not censored,0.4331
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,2,20087,not censored,0.4587
+S_LibA-251122-293T_camel_DPP4-RBDI53-50_pool1-6IC99,0.0086,True,>2,5773,not censored,0.4811
