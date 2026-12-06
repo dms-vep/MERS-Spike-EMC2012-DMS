@@ -1,0 +1,67 @@
+LOCUS       pGGAselect_AmpR         2405 bp    DNA     circular SYN 30-AUG-2024
+DEFINITION  Made by Brendan Larsen. This is the pGGA shuttle vector (#4799), except the Chloramphenicol resistance has been replaced with Ampicillin Resistance (AmpR).
+ACCESSION
+VERSION     .
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+COMMENT     Annotated with pLannotate v1.2.0.
+FEATURES             Location/Qualifiers
+     rep_origin      1..589
+     regulatory      1019..1037
+                     /note="Geneious type: promoter"
+                     /note="pLannotate"
+                     /standard_name="SP6 promoter"
+     intron          complement(1224..1240)
+                     /note="pLannotate"
+                     /standard_name="CMV intron (fragment)"
+     regulatory      1360..1464
+                     /note="Geneious type: promoter"
+                     /note="pLannotate"
+                     /standard_name="AmpR promoter"
+     CDS             1465..2325
+                     /note="pLannotate"
+                     /standard_name="AmpR"
+ORIGIN      
+        1 ttgagatcct ttttttctgc gcgtaatctg ctgcttgcaa acaaaaaaac caccgctacc
+       61 agcggtggtt tgtttgccgg atcaagagct accaactctt tttccgaagg taactggctt
+      121 cagcagagcg cagataccaa atactgttct tctagtgtag ccgtagttag gccaccactt
+      181 caagaactct gtagcaccgc ctacatacct cgctctgcta atcctgttac cagtggctgc
+      241 tgccagtggc gataagtcgt gtcttaccgg gttggactca agacgatagt taccggataa
+      301 ggcgcagcgg tcgggctgaa cggggggttc gtgcacacag cccagcttgg agcgaacgac
+      361 ctacaccgaa ctgagatacc tacagcgtga gctatgagaa agcgccacgc ttcccgaagg
+      421 gagaaaggcg gacaggtatc cggtaagcgg cagggtcgga acaggagagc gcacgaggga
+      481 gcttccaggg ggaaacgcct ggtatcttta tagtcctgtc gggtttcgcc acctctgact
+      541 tgagcgtcga tttttgtgat gctcgtcagg ggggcggagc ctatggaaaa acgccagcaa
+      601 tgcggccttt ttacggttcc tggccttttg ctggcctttt gctcacatgt tctttcctgc
+      661 gttatcccct gattctgtgg ataaccgtat taccgccttt gagtgagctg ataccgctcg
+      721 ccgcagccga acgaccgagc gcagcgagtc agtgagcgag gaagccgaaa aatcaataat
+      781 cagacaacaa gatgtgcgaa ctcgatattt tacacgactc tctttaccaa ttctgccccg
+      841 aattacactt aaaacgactc aacagcttaa cgttggcttg ccacgcatta cttgactgta
+      901 aaactctcac tcttaccgaa cttggccgta acctgccaac caaagcgaga acaaaacata
+      961 acatcaaacg aatcgaccga ttgttaggta atcgtcacct gcaggaaggt ttaaacgcat
+     1021 ttaggtgaca ctatagaagt gtgtatcgct cgagggatcc gaattcgaag tcttggtacg
+     1081 gagcgagacc ggagcgagac gggagtcgtc ttcgctttcc agatctgata acttgtgaag
+     1141 acgaccatcg tctcaccatg gtctcaccat tcctgtagac ttcttaatta agacgtcaga
+     1201 attctcgagg cggccgcatg tgagtctccc tatagtgagt atggcagtct agatcattct
+     1261 tgaagacgaa agggcctcgt gatacgccta tttttatagg ttaatgtcat gataataatg
+     1321 gtttcttaga cgtcaggtgg cacttttcgg ggaaatgtgc gcggaacccc tatttgttta
+     1381 tttttctaaa tacattcaaa tatgtatccg ctcatgagac aataaccctg ataaatgctt
+     1441 caataatatt gaaaaaggaa gagtatgagt attcaacatt tccgtgtcgc ccttattccc
+     1501 ttttttgcgg cattttgcct tcctgttttt gctcacccag aaacgctggt gaaagtaaaa
+     1561 gatgctgaag atcagttggg tgcacgagtg ggttacatcg aactggatct caacagcggt
+     1621 aagatccttg agagttttcg ccccgaagaa cgttttccaa tgatgagcac ttttaaagtt
+     1681 ctgctatgtg gcgcggtatt atcccgtatt gacgccgggc aagagcaact cggtcgccgc
+     1741 atacactatt ctcagaatga cttggttgag tactcaccag tcacagaaaa gcatcttacg
+     1801 gatggcatga cagtaagaga attatgcagt gctgccataa ccatgagtga taacactgcg
+     1861 gccaacttac ttctgacaac gatcggagga ccgaaggagc taaccgcttt tttgcacaac
+     1921 atgggggatc atgtaactcg ccttgatcgt tgggaaccgg agctgaatga agccatacca
+     1981 aacgacgagc gtgacaccac gatgcctgta gcaatggcaa caacgttgcg caaactatta
+     2041 actggcgaac tacttactct agcttcccgg caacaattaa tagactggat ggaggcggat
+     2101 aaagttgcag gaccacttct gcgctcggcc cttccggctg gctggtttat tgctgataaa
+     2161 tctggagccg gtgagcgtgg gtctcgcggt atcattgcag cactggggcc agatggtaag
+     2221 ccctcccgta tcgtagttat ctacacgacg gggagtcagg caactatgga tgaacgaaat
+     2281 agacagatcg ctgagatagg tgcctcactg attaagcatt ggtaactgtc agaccaagta
+     2341 atcccttaac gtgagttttc gttccactga gcgtcagacc ccgtagaaaa gatcaaagga
+     2401 tcttc
+//
