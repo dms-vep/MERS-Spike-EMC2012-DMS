@@ -1406,6 +1406,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 90,G,L,RBD-I53-50 pool1,-0.0656,RBD-I53-50 sera
 90,G,M,RBD-I53-50 pool1,-0.2007,RBD-I53-50 sera
 90,G,N,RBD-I53-50 pool1,-0.4967,RBD-I53-50 sera
+90,G,P,RBD-I53-50 pool1,-2.257,RBD-I53-50 sera
 90,G,Q,RBD-I53-50 pool1,-0.1347,RBD-I53-50 sera
 90,G,R,RBD-I53-50 pool1,0.08053,RBD-I53-50 sera
 90,G,S,RBD-I53-50 pool1,-0.2371,RBD-I53-50 sera
@@ -2246,6 +2247,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 147,F,R,RBD-I53-50 pool1,-0.4357,RBD-I53-50 sera
 147,F,S,RBD-I53-50 pool1,0.1508,RBD-I53-50 sera
 147,F,T,RBD-I53-50 pool1,0.04029,RBD-I53-50 sera
+147,F,V,RBD-I53-50 pool1,1.85,RBD-I53-50 sera
 147,F,W,RBD-I53-50 pool1,-0.005793,RBD-I53-50 sera
 147,F,Y,RBD-I53-50 pool1,0.5491,RBD-I53-50 sera
 148,M,A,RBD-I53-50 pool1,-0.06001,RBD-I53-50 sera
@@ -3317,6 +3319,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 226,N,Q,RBD-I53-50 pool1,-0.6776,RBD-I53-50 sera
 226,N,R,RBD-I53-50 pool1,0.08517,RBD-I53-50 sera
 226,N,S,RBD-I53-50 pool1,0.0827,RBD-I53-50 sera
+226,N,T,RBD-I53-50 pool1,2.308,RBD-I53-50 sera
 226,N,V,RBD-I53-50 pool1,-0.001044,RBD-I53-50 sera
 226,N,W,RBD-I53-50 pool1,-0.0917,RBD-I53-50 sera
 227,S,A,RBD-I53-50 pool1,0.02581,RBD-I53-50 sera
@@ -4131,6 +4134,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 288,D,A,RBD-I53-50 pool1,0.0732,RBD-I53-50 sera
 288,D,C,RBD-I53-50 pool1,0.09999,RBD-I53-50 sera
 288,D,E,RBD-I53-50 pool1,0.06604,RBD-I53-50 sera
+288,D,F,RBD-I53-50 pool1,0.3262,RBD-I53-50 sera
 288,D,G,RBD-I53-50 pool1,-0.2279,RBD-I53-50 sera
 288,D,H,RBD-I53-50 pool1,1.297,RBD-I53-50 sera
 288,D,I,RBD-I53-50 pool1,1.234,RBD-I53-50 sera
@@ -4597,6 +4601,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 321,L,T,RBD-I53-50 pool1,-0.1063,RBD-I53-50 sera
 322,T,A,RBD-I53-50 pool1,-0.08599,RBD-I53-50 sera
 322,T,D,RBD-I53-50 pool1,0.6413,RBD-I53-50 sera
+322,T,E,RBD-I53-50 pool1,2.636,RBD-I53-50 sera
 322,T,G,RBD-I53-50 pool1,0.004569,RBD-I53-50 sera
 322,T,H,RBD-I53-50 pool1,-0.1825,RBD-I53-50 sera
 322,T,I,RBD-I53-50 pool1,0.3366,RBD-I53-50 sera
@@ -6569,6 +6574,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 474,S,G,RBD-I53-50 pool1,-0.2543,RBD-I53-50 sera
 474,S,H,RBD-I53-50 pool1,0.07832,RBD-I53-50 sera
 474,S,I,RBD-I53-50 pool1,0.0806,RBD-I53-50 sera
+474,S,L,RBD-I53-50 pool1,2.138,RBD-I53-50 sera
 474,S,N,RBD-I53-50 pool1,-0.1547,RBD-I53-50 sera
 474,S,P,RBD-I53-50 pool1,-0.1894,RBD-I53-50 sera
 474,S,R,RBD-I53-50 pool1,1.474,RBD-I53-50 sera
@@ -7017,6 +7023,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 506,L,N,RBD-I53-50 pool1,-0.0398,RBD-I53-50 sera
 506,L,P,RBD-I53-50 pool1,-0.2383,RBD-I53-50 sera
 506,L,Q,RBD-I53-50 pool1,1.109,RBD-I53-50 sera
+506,L,R,RBD-I53-50 pool1,1.749,RBD-I53-50 sera
 506,L,S,RBD-I53-50 pool1,0.5737,RBD-I53-50 sera
 506,L,T,RBD-I53-50 pool1,0.3012,RBD-I53-50 sera
 506,L,V,RBD-I53-50 pool1,-0.04182,RBD-I53-50 sera
@@ -8968,6 +8975,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 664,D,F,RBD-I53-50 pool1,0.06022,RBD-I53-50 sera
 664,D,G,RBD-I53-50 pool1,-0.2407,RBD-I53-50 sera
 664,D,I,RBD-I53-50 pool1,0.3375,RBD-I53-50 sera
+664,D,K,RBD-I53-50 pool1,2.418,RBD-I53-50 sera
 664,D,L,RBD-I53-50 pool1,-0.6625,RBD-I53-50 sera
 664,D,M,RBD-I53-50 pool1,0.5601,RBD-I53-50 sera
 664,D,N,RBD-I53-50 pool1,0.09608,RBD-I53-50 sera
@@ -10883,6 +10891,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 800,Q,D,RBD-I53-50 pool1,-1.06,RBD-I53-50 sera
 800,Q,E,RBD-I53-50 pool1,-0.0168,RBD-I53-50 sera
 800,Q,F,RBD-I53-50 pool1,-0.482,RBD-I53-50 sera
+800,Q,G,RBD-I53-50 pool1,2.741,RBD-I53-50 sera
 800,Q,K,RBD-I53-50 pool1,-0.3145,RBD-I53-50 sera
 800,Q,L,RBD-I53-50 pool1,-0.00349,RBD-I53-50 sera
 800,Q,M,RBD-I53-50 pool1,0.02554,RBD-I53-50 sera
@@ -12392,6 +12401,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 924,I,D,RBD-I53-50 pool1,1.742,RBD-I53-50 sera
 924,I,E,RBD-I53-50 pool1,0.262,RBD-I53-50 sera
 924,I,F,RBD-I53-50 pool1,0.03452,RBD-I53-50 sera
+924,I,H,RBD-I53-50 pool1,1.929,RBD-I53-50 sera
 924,I,K,RBD-I53-50 pool1,0.9061,RBD-I53-50 sera
 924,I,L,RBD-I53-50 pool1,0.09677,RBD-I53-50 sera
 924,I,M,RBD-I53-50 pool1,0.5091,RBD-I53-50 sera
@@ -12780,6 +12790,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 950,S,Y,RBD-I53-50 pool1,0.345,RBD-I53-50 sera
 951,L,A,RBD-I53-50 pool1,0.01462,RBD-I53-50 sera
 951,L,C,RBD-I53-50 pool1,-0.1745,RBD-I53-50 sera
+951,L,F,RBD-I53-50 pool1,-2.211,RBD-I53-50 sera
 951,L,I,RBD-I53-50 pool1,-0.3776,RBD-I53-50 sera
 951,L,N,RBD-I53-50 pool1,0.1604,RBD-I53-50 sera
 951,L,P,RBD-I53-50 pool1,-0.3937,RBD-I53-50 sera
@@ -12915,6 +12926,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 961,T,V,RBD-I53-50 pool1,0.2405,RBD-I53-50 sera
 961,T,W,RBD-I53-50 pool1,0.1842,RBD-I53-50 sera
 961,T,Y,RBD-I53-50 pool1,0.9965,RBD-I53-50 sera
+962,A,D,RBD-I53-50 pool1,1.13,RBD-I53-50 sera
 962,A,F,RBD-I53-50 pool1,0.2749,RBD-I53-50 sera
 962,A,G,RBD-I53-50 pool1,0.4014,RBD-I53-50 sera
 962,A,H,RBD-I53-50 pool1,-0.1375,RBD-I53-50 sera
@@ -12958,6 +12970,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 964,L,Y,RBD-I53-50 pool1,2.22,RBD-I53-50 sera
 965,S,A,RBD-I53-50 pool1,0.1071,RBD-I53-50 sera
 965,S,C,RBD-I53-50 pool1,0.4297,RBD-I53-50 sera
+965,S,D,RBD-I53-50 pool1,1.973,RBD-I53-50 sera
 965,S,G,RBD-I53-50 pool1,0.07653,RBD-I53-50 sera
 965,S,I,RBD-I53-50 pool1,0.8487,RBD-I53-50 sera
 965,S,K,RBD-I53-50 pool1,-0.1505,RBD-I53-50 sera
@@ -14202,6 +14215,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 1068,D,N,RBD-I53-50 pool1,0.9541,RBD-I53-50 sera
 1068,D,S,RBD-I53-50 pool1,1.858,RBD-I53-50 sera
 1068,D,T,RBD-I53-50 pool1,1.086,RBD-I53-50 sera
+1068,D,V,RBD-I53-50 pool1,2.132,RBD-I53-50 sera
 1068,D,W,RBD-I53-50 pool1,1.105,RBD-I53-50 sera
 1068,D,Y,RBD-I53-50 pool1,1.707,RBD-I53-50 sera
 1069,R,C,RBD-I53-50 pool1,1.111,RBD-I53-50 sera
@@ -14413,6 +14427,7 @@ site,wildtype,mutant,antibody,escape,antibody_set
 1087,V,M,RBD-I53-50 pool1,0.6176,RBD-I53-50 sera
 1087,V,P,RBD-I53-50 pool1,0.005349,RBD-I53-50 sera
 1087,V,Q,RBD-I53-50 pool1,1.196,RBD-I53-50 sera
+1087,V,R,RBD-I53-50 pool1,2.135,RBD-I53-50 sera
 1087,V,S,RBD-I53-50 pool1,0.05777,RBD-I53-50 sera
 1087,V,T,RBD-I53-50 pool1,0.05845,RBD-I53-50 sera
 1087,V,W,RBD-I53-50 pool1,0.3388,RBD-I53-50 sera
