@@ -1,0 +1,83 @@
+# --------------------------------------------------------------------------------------
+# Define how to create summary plots across multiple assays.
+# --------------------------------------------------------------------------------------
+
+# define defaults shared across summaries
+summary_default: &summary_default
+  min_times_seen: 2  # only include mutations with times_seen >= this
+  min_frac_models: 0.75  # only include mutations in >= this fraction of models (selections)
+  alphabet: [A, C, D, E, F, G, H, I, K, L, M, N, P, Q, R, S, T, V, W, Y]  # amino acids to include
+  init_floor_escape_at_zero: false  # initially floor site escape to be >= 0?
+  init_site_escape_stat: sum  # initially show site escape as this statistic
+
+cell_entry_default: &cell_entry_default
+  stat: effect  # column to plot
+  color_scheme: redblue
+  max_at_least: 2
+  fixed_min: -4
+  init_min_value: -1.5
+  le_filters:
+    effect_std: 1.5  # remove if std > than this
+  csv: results/func_effects/averages/293T-camel-DPP4_entry_func_effects.csv
+
+sera_escape_default: &sera_escape_default
+  stat: escape_median
+  positive_color: "#56B4E9"  # light blue, positive heatmap color
+  negative_color: "#E69F00"  # orange, negative heatmap color
+  max_at_least: 2  # make heatmap max at least
+  min_at_least: -2  # make heatmap min at least this
+  le_filters:
+    escape_std: 2.5
+  antibody_list:
+    RBD-I53-50 pool1: results/antibody_escape/averages/RBD-I53-50_pool1-sera_mut_effect.csv
+
+camel_DPP4_binding_default: &camel_DPP4_binding_default
+  stat: binding_median
+  positive_color: "#009E73"  # green
+  negative_color: "#F0E442"  # yellow
+  max_at_least: 2
+  min_at_least: -2
+  le_filters:
+    binding_std: 2
+  antibody_list:
+    camel DPP4 binding: results/receptor_affinity/averages/camel_DPP4_binding_mut_effect.csv
+
+mab_escape_default: &mab_escape_default
+  stat: escape_median
+  positive_color: "#56B4E9"  # light blue, positive heatmap color
+  negative_color: "#E69F00"  # orange, negative heatmap color
+  max_at_least: 2  # make heatmap max at least
+  min_at_least: -2  # make heatmap min at least this
+  le_filters:
+    escape_std: 3
+
+sera_escape_and_DPP4_binding:
+  <<: *summary_default
+  antibody_escape:
+    RBD-I53-50 sera:
+      <<: *sera_escape_default
+    camel DPP4 binding: *camel_DPP4_binding_default
+  other_phenotypes:
+    entry in camel DPP4 cells:
+      <<: *cell_entry_default
+      init_min_value: -1.5
+      csv: results/func_effects/averages/293T-camel-DPP4_entry_func_effects.csv
+
+phenotypes:
+  <<: *summary_default
+  antibody_escape:
+    anti-RBD sera:
+      <<: *sera_escape_default
+    antibody LCA60:
+      <<: *mab_escape_default
+      antibody_list:
+        LCA60: results/antibody_escape/averages/LCA60_mut_effect.csv
+    antibody 4C2:
+      <<: *mab_escape_default
+      antibody_list:
+        4C2: results/antibody_escape/averages/4C2_mut_effect.csv
+    cDPP4 binding:
+      <<: *camel_DPP4_binding_default
+  other_phenotypes:
+    entry in 293T_camel_DPP4 cells:
+      <<: *cell_entry_default

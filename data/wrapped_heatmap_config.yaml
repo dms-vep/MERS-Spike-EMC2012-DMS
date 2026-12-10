@@ -1,9 +1,9 @@
 # Configuration to make wrapped (multi-row) heatmaps
 
 entry_camel_DPP4:
-  data_csv: results/summaries/entry_293T-various-DPP4s.csv
+  data_csv: results/summaries/phenotypes.csv
   title: effect of mutations to MERS-CoV spike on entry in cells expressing camel DPP4
-  effect_col: entry in camel DPP4 cells
+  effect_col: entry in 293T camel DPP4 cells
   data_query_str: null
   sites_per_row: 150  # how many sites in each row
   site_label_freq: 5  # label sites at this frequency

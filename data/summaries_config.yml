@@ -15,20 +15,11 @@ cell_entry_default: &cell_entry_default
   color_scheme: redblue
   max_at_least: 2
   fixed_min: -4
-  init_min_value: null
+  init_min_value: -1.5
   le_filters:
     effect_std: 1.5  # remove if std > than this
+  csv: results/func_effects/averages/293T-camel-DPP4_entry_func_effects.csv
 
-# Entry in 293T cells with different DPP4s
-entry_293T-various-DPP4s:
-  <<: *summary_default
-  antibody_escape: {}
-  other_phenotypes:
-    entry in camel DPP4 cells:
-      <<: *cell_entry_default
-      csv: results/func_effects/averages/293T-camel-DPP4_entry_func_effects.csv
-
-# default used for sera
 sera_escape_default: &sera_escape_default
   stat: escape_median
   positive_color: "#56B4E9"  # light blue, positive heatmap color
@@ -36,28 +27,35 @@ sera_escape_default: &sera_escape_default
   max_at_least: 2  # make heatmap max at least
   min_at_least: -2  # make heatmap min at least this
   le_filters:
-    escape_std: 2
+    escape_std: 2.5
+  antibody_list:
+    RBD-I53-50 pool1: results/antibody_escape/averages/RBD-I53-50_pool1-sera_mut_effect.csv
 
-# default used for camel DPP4 binding
 camel_DPP4_binding_default: &camel_DPP4_binding_default
   stat: binding_median
   positive_color: "#009E73"  # green
   negative_color: "#F0E442"  # yellow
-  fixed_max: 3
-  fixed_min: -3
+  max_at_least: 2
+  min_at_least: -2
   le_filters:
     binding_std: 2
   antibody_list:
     camel DPP4 binding: results/receptor_affinity/averages/camel_DPP4_binding_mut_effect.csv
 
-# Escape from different sera and binding to camel DPP4
+mab_escape_default: &mab_escape_default
+  stat: escape_median
+  positive_color: "#56B4E9"  # light blue, positive heatmap color
+  negative_color: "#E69F00"  # orange, negative heatmap color
+  max_at_least: 2  # make heatmap max at least
+  min_at_least: -2  # make heatmap min at least this
+  le_filters:
+    escape_std: 3
+
 sera_escape_and_DPP4_binding:
   <<: *summary_default
   antibody_escape:
     RBD-I53-50 sera:
       <<: *sera_escape_default
-      antibody_list:
-        RBD-I53-50 pool1: results/antibody_escape/averages/RBD-I53-50_pool1-sera_mut_effect.csv
     camel DPP4 binding: *camel_DPP4_binding_default
   other_phenotypes:
     entry in camel DPP4 cells:
@@ -65,48 +63,21 @@ sera_escape_and_DPP4_binding:
       init_min_value: -1.5
       csv: results/func_effects/averages/293T-camel-DPP4_entry_func_effects.csv
 
-# Escape from RBD sera only and binding to camel DPP4
-RBD_sera_escape_and_DPP4_binding:
+phenotypes:
   <<: *summary_default
   antibody_escape:
-    camel DPP4 binding: *camel_DPP4_binding_default
     anti-RBD sera:
       <<: *sera_escape_default
+    antibody LCA60:
+      <<: *mab_escape_default
       antibody_list:
-        RBD-I53-50 pool1: results/antibody_escape/averages/RBD-I53-50_pool1-sera_mut_effect.csv
-  other_phenotypes:
-    entry in camel DPP4 cells:
-      <<: *cell_entry_default
-      init_min_value: -1.5
-      csv: results/func_effects/averages/293T-camel-DPP4_entry_func_effects.csv
-
-# default used for camel DPP4 binding as an other phenotype
-receptor_binding_default: &receptor_binding_default
-  stat: binding_median
-  color_scheme: purplegreen
-  max_at_least: 2
-  min_at_least: -2
-  init_min_value: -20
-  le_filters:
-    binding_std: 2
-  csv: results/receptor_affinity/averages/camel_DPP4_binding_mut_effect.csv
-
-# Escape from RBD immunized sera, entry in camel DPP4 cells, and binding to camel DPP4
-summary_of_phenotypes:
-  <<: *summary_default
-  antibody_escape:
-    RBD immunized sera:
-      <<: *sera_escape_default
-      positive_color: "#3d405b"
-      negative_color: "#e07a5f"
-      le_filters:
-        escape_std: 2.5
+        LCA60: results/antibody_escape/averages/LCA60_mut_effect.csv
+    antibody 4C2:
+      <<: *mab_escape_default
       antibody_list:
-        RBD-I53-50 pool1: results/antibody_escape/averages/RBD-I53-50_pool1-sera_mut_effect.csv
+        4C2: results/antibody_escape/averages/4C2_mut_effect.csv
+    cDPP4 binding:
+      <<: *camel_DPP4_binding_default
   other_phenotypes:
-    entry in 293T_camel_DPP4 cells:
+    entry in 293T camel DPP4 cells:
       <<: *cell_entry_default
-      init_min_value: -1.5
-      csv: results/func_effects/averages/293T-camel-DPP4_entry_func_effects.csv
-    receptor binding:
-      <<: *receptor_binding_default
