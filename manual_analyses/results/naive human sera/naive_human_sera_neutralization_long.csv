@@ -1,0 +1,337 @@
+serum_raw,vep,dilution,rep,value,serum,experiment
+human sera#6,EMC/2012,1:2,0,0.92943,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:2,1,1.1806902,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:2,2,1.2707251,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:8,0,1.95820085,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:8,1,1.77557193,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:8,2,2.81504459,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:32,0,2.2334238,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:32,1,1.8772392,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:32,2,2.0587049,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:128,0,2.028228,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:128,1,1.9856534,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:128,2,2.2997286,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:512,0,1.2639783,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:512,1,1.2381543,Serum 6,heat-inactivated
+human sera#6,EMC/2012,1:512,2,2.0535867,Serum 6,heat-inactivated
+human sera#6,EMC/2012,No serum,0,0.7256301,Serum 6,heat-inactivated
+human sera#6,EMC/2012,No serum,1,0.9771229,Serum 6,heat-inactivated
+human sera#6,EMC/2012,No serum,2,1.297247,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,0,1.0481657,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,1,1.5784876,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,2,1.4132768,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,1.8410282,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.68530072,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.8505116,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,1.9905166,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,2.1769404,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,1.7519341,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,2.0529074,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.6660844,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,1.5677564,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,1.8320439,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.3102071,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,0.9383579,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,0.8507612,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,1.0746194,Serum 6,heat-inactivated
+human sera#6,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,1.0746194,Serum 6,heat-inactivated
+human sera#12,EMC/2012,1:2,0,1.51038892,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:2,1,1.57032499,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:2,2,1.8034097,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:8,0,1.80207778,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:8,1,1.8779968,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:8,2,1.96323921,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:32,0,2.12306873,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:32,1,2.03782632,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:32,2,1.69952051,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:128,0,1.84869473,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:128,1,1.83004795,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:128,2,1.53835908,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:512,0,1.38252531,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:512,1,1.05873735,Serum 12,heat-inactivated
+human sera#12,EMC/2012,1:512,2,1.16382525,Serum 12,heat-inactivated
+human sera#12,EMC/2012,No serum,0,0.8732019,Serum 12,heat-inactivated
+human sera#12,EMC/2012,No serum,1,1.1242674,Serum 12,heat-inactivated
+human sera#12,EMC/2012,No serum,2,1.0025306,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,0,1.5849434,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,1,1.586942,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,2,1.8791917,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,1.6511215,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.5507439,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.7890295,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,1.8583167,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,1.973129,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,2.0124362,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,1.0950477,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.6522318,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,1.9995559,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,1.041972,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.2520542,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,1.7768155,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,0.9458139,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,0.9886742,Serum 12,heat-inactivated
+human sera#12,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,1.0655119,Serum 12,heat-inactivated
+human sera#32,EMC/2012,1:2,0,0.6657854,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:2,1,0.8410943,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:2,2,1.0139751,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:8,0,0.7742405,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:8,1,1.2180974,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:8,2,1.3205633,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:32,0,0.9228403,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:32,1,1.280095,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:32,2,1.4306372,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:128,0,0.7326391,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:128,1,1.3806184,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:128,2,1.1344089,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:512,0,0.7784493,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:512,1,1.2100038,Serum 32,heat-inactivated
+human sera#32,EMC/2012,1:512,2,1.3390169,Serum 32,heat-inactivated
+human sera#32,EMC/2012,No serum,0,0.7167755,Serum 32,heat-inactivated
+human sera#32,EMC/2012,No serum,1,1.0403604,Serum 32,heat-inactivated
+human sera#32,EMC/2012,No serum,2,1.2428641,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,0,0.6264409,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,1,1.1600574,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,2,0.8638795,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,1.1754454,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.5745408,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.3089736,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,1.1718052,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,1.4904859,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,1.1178644,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,1.1658485,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.6202085,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,0.7932271,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,1.198941,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.2144945,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,0.8327726,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,0.998566,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,0.9608405,Serum 32,heat-inactivated
+human sera#32,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,1.0405935,Serum 32,heat-inactivated
+human sera#35,EMC/2012,1:2,0,1.38513514,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:2,1,1.54054054,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:2,2,1.44341216,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:8,0,1.79814189,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:8,1,1.93243243,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:8,2,1.31165541,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:32,0,1.79222973,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:32,1,1.86655405,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:32,2,1.42820946,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:128,0,1.73564189,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:128,1,1.63766892,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:128,2,1.01773649,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:512,0,1.16131757,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:512,1,0.86824324,Serum 35,heat-inactivated
+human sera#35,EMC/2012,1:512,2,1.04054054,Serum 35,heat-inactivated
+human sera#35,EMC/2012,No serum,0,0.92820946,Serum 35,heat-inactivated
+human sera#35,EMC/2012,No serum,1,0.98733108,Serum 35,heat-inactivated
+human sera#35,EMC/2012,No serum,2,1.08445946,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,0,1.52571359,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,1,1.42676819,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,2,1.44386986,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,1.69917342,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.6173297,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.66863472,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,1.59900647,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,1.6454253,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,0.9420579,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,1.66252698,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.8078912,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,1.56480313,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,0.93533939,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.33637363,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,1.02866566,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,1.0274441,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,1.1579055,Serum 35,heat-inactivated
+human sera#35,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,0.8146504,Serum 35,heat-inactivated
+human sera#36,EMC/2012,1:2,0,0.97124813,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:2,1,1.33023101,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:2,2,1.41897956,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:8,0,1.37310952,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:8,1,1.69021107,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:8,2,1.72610936,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:32,0,1.4568722,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:32,1,1.78494266,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:32,2,1.76599634,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:128,0,1.16270567,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:128,1,1.85075619,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:128,2,1.83779292,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:512,0,0.82725611,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:512,1,1.47282699,Serum 36,heat-inactivated
+human sera#36,EMC/2012,1:512,2,1.8976234,Serum 36,heat-inactivated
+human sera#36,EMC/2012,No serum,0,0.97244474,Serum 36,heat-inactivated
+human sera#36,EMC/2012,No serum,1,0.91071963,Serum 36,heat-inactivated
+human sera#36,EMC/2012,No serum,2,1.11683563,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,0,1.51157574,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,1,1.74174444,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,2,1.88307609,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,2.00152548,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,2.23842426,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.98268126,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,1.95576095,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,1.89922828,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,2.24650036,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,2.00690955,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.66367552,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,1.40120244,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,1.55330223,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,0.86616116,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,0.96011307,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,1.10507897,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,1.0485463,Serum 36,heat-inactivated
+human sera#36,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,0.84637473,Serum 36,heat-inactivated
+serum pool 1,EMC/2012,1:2,0,2.04820722,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:2,1,2.10696726,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:2,2,2.38517808,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:8,0,2.80489267,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:8,1,2.63580765,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:8,2,2.20050366,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:32,0,2.68377503,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:32,1,2.29883679,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:32,2,2.26885718,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:128,0,2.55066555,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:128,1,2.04700803,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:128,2,1.70524044,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:512,0,2.4847104,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:512,1,0.94963425,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,1:512,2,1.29511932,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,No serum,0,1.0393333,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,No serum,1,0.938242,Pooled sera,heat-inactivated
+serum pool 1,EMC/2012,No serum,2,1.0224248,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,0,1.72486259,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,1,1.96087941,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:2,2,1.91561591,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,2.17911413,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,2.40704817,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,2.23892661,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,2.15486583,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,2.29388943,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,2.27449079,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,1.03055286,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.92369867,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,2.02554155,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,1.1302942,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.2158099,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,1.2339153,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,0.9086647,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,0.9621726,Pooled sera,heat-inactivated
+serum pool 1,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,1.1291626,Pooled sera,heat-inactivated
+human sera#9,EMC/2012,1:8,0,1.15112897,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:8,1,1.11268874,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:8,2,0.87456711,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:32,0,1.66539687,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:32,1,1.42124948,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:32,2,2.17758692,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:128,0,1.48981853,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:128,1,0.93150021,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:128,2,1.31527912,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:512,0,1.45968971,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:512,1,0.82293254,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,1:512,2,1.0300942,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,No serum,0,1.3599529,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,No serum,1,0.87217759,Serum 9,non-heat-inactivated
+human sera#9,EMC/2012,No serum,2,0.76786951,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,2.02149693,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.92936723,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,2.42643908,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,2.34180831,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,2.10184259,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,1.89080131,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,1.84795029,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,2.09005856,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,2.05577775,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,1.38301671,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.24375089,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,0.97346808,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,0.99275104,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,1.03753035,Serum 9,non-heat-inactivated
+human sera#9,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,0.96971861,Serum 9,non-heat-inactivated
+human sera#10,EMC/2012,1:8,0,1.1984419,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:8,1,1.18870374,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:8,2,1.43475438,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:32,0,1.35425233,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:32,1,1.32179182,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:32,2,1.32309024,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:128,0,1.74442761,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:128,1,1.64250162,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:128,2,1.77299286,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:512,0,1.36204285,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:512,1,0.93096732,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,1:512,2,1.30685999,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,No serum,0,0.88552261,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,No serum,1,0.99134386,Serum 10,non-heat-inactivated
+human sera#10,EMC/2012,No serum,2,1.12313352,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,1.60684621,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.61817267,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.60231563,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,1.83488548,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,1.61364208,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,1.62798893,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,1.901334,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.78731437,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,1.82129373,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,0.89252454,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.28970551,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,1.62421344,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,0.89101435,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,0.86760634,Serum 10,non-heat-inactivated
+human sera#10,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,1.24137931,Serum 10,non-heat-inactivated
+human sera#13,EMC/2012,1:8,0,1.73641462,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:8,1,1.43473216,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:8,2,1.23921872,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:32,0,1.85650745,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:32,1,1.35118933,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:32,2,1.69116225,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:128,0,1.4411139,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:128,1,1.58789402,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:128,2,1.30767743,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:512,0,0.91607039,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:512,1,0.94855927,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,1:512,2,1.03384258,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,No serum,0,0.99613228,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,No serum,1,0.95842197,Serum 13,non-heat-inactivated
+human sera#13,EMC/2012,No serum,2,1.04544576,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,1.74642127,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.51874574,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.75869121,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,2.22494888,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,1.64485344,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,2.03544649,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,2.43217451,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,2.10770279,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,2.17382413,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,1.22972052,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.28561691,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,1.22017723,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,1.06475801,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,1.01431493,Serum 13,non-heat-inactivated
+human sera#13,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,0.92092706,Serum 13,non-heat-inactivated
+serum pool 2,EMC/2012,1:8,0,1.65103056,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:8,1,1.3681592,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:8,2,1.21179815,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:32,0,2.11656006,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:32,1,1.89836532,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:32,2,2.25088842,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:128,0,1.7981521,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:128,1,1.5366027,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:128,2,1.35678749,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:512,0,1.73134328,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:512,1,0.91400142,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,1:512,2,1.03056148,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,No serum,0,1.21677328,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,No serum,1,0.86780384,Pooled sera,non-heat-inactivated
+serum pool 2,EMC/2012,No serum,2,0.91542289,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,0,1.8382522,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,1,1.78995784,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:8,2,1.65810655,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,0,1.74319663,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,1,1.528555,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:32,2,1.59754695,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,0,1.44499808,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,1,1.41816788,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:128,2,1.76236106,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,0,0.7911077,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,1,1.16519739,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),1:512,2,1.72173246,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,0,0.64737447,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,1,0.86623227,Pooled sera,non-heat-inactivated
+serum pool 2,Jeddah_C7554/KSA/2014 (N166Y Q833R Q1020R),No serum,2,1.48639325,Pooled sera,non-heat-inactivated
