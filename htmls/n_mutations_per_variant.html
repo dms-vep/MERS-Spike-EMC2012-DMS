@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}, "axis": {"grid": false}}, "data": {"name": "data-a31afe4188677af5c8a171ffefb2fdf2"}, "mark": {"type": "bar", "color": "black"}, "encoding": {"column": {"field": "library", "header": {"labelFontSize": 11, "labelFontStyle": "bold", "labelPadding": 0}, "title": null, "type": "nominal"}, "x": {"axis": {"labelAngle": 0}, "field": "n_muts_label", "sort": {"field": "n_muts"}, "title": "number amino-acid mutations", "type": "nominal"}, "y": {"field": "n_variants", "title": "number of barcoded variants", "type": "quantitative"}}, "height": 150, "width": 150, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-a31afe4188677af5c8a171ffefb2fdf2": [{"library": "library A", "n_muts": 0, "n_variants": 16527, "n_muts_label": "0"}, {"library": "library A", "n_muts": 1, "n_variants": 62637, "n_muts_label": "1"}, {"library": "library A", "n_muts": 2, "n_variants": 31656, "n_muts_label": "2"}, {"library": "library A", "n_muts": 3, "n_variants": 8979, "n_muts_label": "3"}, {"library": "library A", "n_muts": 4, "n_variants": 2656, "n_muts_label": ">3"}, {"library": "library B", "n_muts": 0, "n_variants": 15378, "n_muts_label": "0"}, {"library": "library B", "n_muts": 1, "n_variants": 57839, "n_muts_label": "1"}, {"library": "library B", "n_muts": 2, "n_variants": 29760, "n_muts_label": "2"}, {"library": "library B", "n_muts": 3, "n_variants": 8239, "n_muts_label": "3"}, {"library": "library B", "n_muts": 4, "n_variants": 2488, "n_muts_label": ">3"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
